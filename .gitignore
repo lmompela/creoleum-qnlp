@@ -1,0 +1,123 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.qnlp/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# PyCharm
+.idea/
+
+# VSCode
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
+
+# Models and data (large files)
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Logs
+logs/
+*.log
+
+# Results and outputs
+results/
+outputs/
+
+# Data files (users should provide their own training data)
+data/*.txt
+data/*.conllu
+*.csv
+*.tsv
+*.json
+*.jsonl
+
+# BUT keep sample data for testing
+!data/sample/
+!data/sample/*
+
+# Process documentation (keep locally, don't push to GitHub)
+.project-status.md
+REFACTORING_SUMMARY.md
+GITHUB_PUSH_CHECKLIST.md
+TESTING_GUIDE.md
+CONFIGURATION_REFACTORING.md
+
+# Deprecated experiment scripts
+scripts/run_*Dexps.sh
+
+# Archive old configs
+experiments/configs/archive/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Editors
+*~
+*.sublime-project
+*.sublime-workspace

@@ -1,0 +1,40 @@
+# Default Configuration
+# Use command-line arguments to override these defaults
+
+# Features to extract from tokens
+features:
+  include:
+    - entropy
+    - vowel_ratio
+    - syllable_complexity
+
+# Quantum embedding settings
+embedding:
+  entangled: false  # Use entangled quantum gates (--entangled to enable)
+
+# Pipeline type: "quantum" or "classical"
+pipeline: quantum
+
+# Model type: "logistic" or "svm"
+model: logistic
+
+# Optional model hyperparameters (uncomment to use)
+# logistic_params:
+#   max_iter: 500
+#   C: 0.5
+#   penalty: l1
+#   solver: liblinear
+#
+# svm_params:
+#   C: 1.0
+#   kernel: rbf
+#   gamma: scale
+
+# Data paths
+paths:
+  train_creole: data/creole_dataset.txt
+  train_not_creole: data/french_dataset.txt
+  eval_gold: data/test_qnlp.csv
+  pred_out: results/predictions.csv
+  model_out: models/model.pkl
+  metrics_out: results/metrics.txt

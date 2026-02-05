@@ -1,0 +1,21 @@
+# Sample Configuration for Quick Testing
+# Use this to test the installation with small sample data
+
+features:
+  include:
+    - entropy
+    - vowel_ratio
+
+embedding:
+  entangled: false
+
+pipeline: quantum
+model: logistic
+
+paths:
+  train_creole: data/sample/creole_sample.txt
+  train_not_creole: data/sample/french_sample.txt
+  eval_gold: data/sample/test_sample.csv
+  pred_out: results/predictions_sample.csv
+  model_out: models/model_sample.pkl
+  metrics_out: results/metrics_sample.txt
