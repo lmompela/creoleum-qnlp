@@ -121,3 +121,6 @@ dmypy.json
 *~
 *.sublime-project
 *.sublime-workspace
+
+# Local workflow notes
+.github-push-guide.md
